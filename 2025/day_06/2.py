@@ -41,7 +41,6 @@ def construct_block(block):
 
 
 def main():
-    a = readfile()
     trans = transposereadfile()
     res = 0
     for block in trans:
